@@ -1,0 +1,50 @@
+
+    COMPANY HANDBOOK - EMPLOYEE GUIDE
+    
+    Section 1: Company Overview
+    Our company specializes in cloud computing and AI solutions. We have over 500 employees
+    across 5 continents. Founded in 2010, we're committed to innovation and customer success.
+    
+    Section 2: Work Hours and Flexibility
+    Standard work hours are 9 AM to 5 PM, Monday through Friday. We offer flexible work 
+    arrangements including remote work options. Employees can work from home up to 3 days 
+    per week with manager approval.
+    
+    Section 3: Benefits Package
+    - Health Insurance: Comprehensive medical, dental, and vision coverage for employees
+      and their families. Company covers 80% of premiums.
+    - 401(k) Retirement Plan: 3% company match on contributions. Immediate vesting.
+    - Paid Time Off: 20 days vacation, 10 days sick leave, 5 days personal days annually.
+    - Professional Development: $2,000 annual budget for training and certifications.
+    
+    Section 4: Compensation Structure
+    Salaries are determined by role, experience, and market rates. Employees receive annual
+    reviews and are eligible for performance bonuses up to 15% of base salary. Cost of living
+    adjustments are reviewed annually.
+    
+    Section 5: Leave Policies
+    Maternity Leave: 16 weeks paid
+    Paternity Leave: 8 weeks paid
+    Sick Leave: 10 days per year, can carry over 5 days
+    Bereavement Leave: 5 days for immediate family
+    
+    Section 6: Travel and Expenses
+    Company covers all travel expenses for business trips. Employees flying over 6 hours
+    are eligible for business class. Meal per diem is $50/day.
+    
+    Section 7: Code of Conduct
+    All employees must maintain professional standards. Harassment, discrimination, and
+    unethical behavior are strictly prohibited. Violations will result in disciplinary action.
+    
+    Section 8: Remote Work Guidelines
+    - Ensure stable internet connection
+    - Maintain quiet working environment
+    - Attend all scheduled meetings on time
+    - Use company VPN for accessing internal systems
+    - No client meetings during off-hours without approval
+    
+    Section 9: Training and Development
+    We offer training programs in cloud technologies, AI/ML, and leadership skills. 
+    Employees can attend external conferences with manager approval and budget availability.
+    Tuition reimbursement available for job-related degree programs (up to $5,000/year).
+    
